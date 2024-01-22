@@ -4,7 +4,7 @@
 - `.dff.PS3.preinstanced` and `.rws.PS3.preinstanced` - Mesh storage.
 - `.exa.snu` - Voicelines.
 - `.mus` and `.msb` - Music tracks.
-- `.LH2` - String localization.
+- `.LH2` - String localization. (Magic: "2HCL")
 - `.txd` - Texture dictionaries.
 - `.hko.PS3`, `.hkt.PS3` - Havok collision data.
 
