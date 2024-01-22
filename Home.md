@@ -30,3 +30,7 @@
 - `StreamSetConfig`
 - `LightTOC`
 - `.hko.PS3`
+- `.amb` - Ambient sounds?
+- `.rcm_b`
+- `.aub`
+- `.mib`
