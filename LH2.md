@@ -2,7 +2,7 @@
 
 This file holds translation data.
 
-Columns hold each language (English, French, Italian, Spanish) and the translation key.
+Columns hold each language and the translation key.
 Rows hold an individual string to be translated.
 
 ## File Format
@@ -16,7 +16,9 @@ Unknown 8 bytes.
 uint32 - Number of rows in the translation table.
 uint32 - Number of columns in the translation table.
 
-Unknown 8 bytes.
+(Only populated when file is loaded into RAM)
+uint32 - Pointer to Hashed string ID list.
+uint32 - Pointer to table lists.
 
 For each row:
   uint32 - Hash of entry key.
