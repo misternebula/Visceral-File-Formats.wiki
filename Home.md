@@ -7,6 +7,7 @@
 - `.LH2` - [String localization.](LH2)
 - `.txd` - Texture dictionaries.
 - `.hko.PS3`, `.hkt.PS3` - Havok collision data.
+- `.str` - Generic container
 
 ## Unknown
 - `.acs.PS3` - Something to do with collision.
