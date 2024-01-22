@@ -1,11 +1,12 @@
 # Welcome to the TSG-File-Formats wiki!
 
 ## Known
-- `.dff.PS3.preinstanced` and `.rws.PS3.preinstanced`
-- `.exa.snu`
+- `.dff.PS3.preinstanced` and `.rws.PS3.preinstanced` - Mesh storage
+- `.exa.snu` - Voicelines.
 - `.mus` and `.msb`
 - `.LH2` - String localization.
 - `.txd` - Texture dictionaries.
+- `.hko.PS3`, `.hkt.PS3` - Havok collision data.
 
 ## Unknown
 - `.ctb`
@@ -29,7 +30,6 @@
 - `.dat` - Level data?
 - `StreamSetConfig`
 - `LightTOC`
-- `.hko.PS3`
 - `.amb` - Ambient sounds?
 - `.rcm_b`
 - `.aub`
