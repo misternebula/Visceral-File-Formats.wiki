@@ -8,7 +8,7 @@ Rows hold an individual string to be translated.
 ## File Format
 
 ```
-Constant 4 Bytes - `32 48 43 4C` ("2HCL")
+Constant 4 Bytes - 32 48 43 4C ("2HCL")
 uint32 - Total size of the file in bytes.
 
 Unknown 8 bytes.
