@@ -4,6 +4,8 @@
 - `.dff.PS3.preinstanced` and `.rws.PS3.preinstanced`
 - `.exa.snu`
 - `.mus` and `.msb`
+- `.LH2` - String localization.
+- `.txd` - Texture dictionaries.
 
 ## Unknown
 - `.ctb`
@@ -15,11 +17,9 @@
 - `.uix`
 - `.vfb` - Visual effects storage
 - `.tox.PS3`
-- `.LH2`
 - `.rcb.PS3`
 - `.bnk.PS3`
 - `.xml.PS3` - Descriptions of IGC shots. (Magic: "SEQM")
-- `.txd` - Texture dictionaries.
 - `.imb` - Impact tables.
 - `.graph` - Navigation graphs?
 - `.sbk` - (Magic: "KNBS")
