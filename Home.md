@@ -9,28 +9,27 @@
 - `.hko.PS3`, `.hkt.PS3` - Havok collision data.
 
 ## Unknown
-- `.ctb`
-- `.alb`
-- `.mib`
-- `.bbn.PS3` - Bone bindings
 - `.acs.PS3` - Something to do with collision.
-- `.hud.bin`
-- `.uix`
-- `.vfb` - Visual effects storage
-- `.tox.PS3`
-- `.rcb.PS3`
+- `.alb`
+- `.amb` - Ambient sounds?
+- `.aub`
+- `.bbn.PS3` - Bone bindings
 - `.bnk.PS3`
-- `.xml.PS3` - Descriptions of IGC shots. (Magic: "SEQM")
-- `.imb` - Impact tables.
+- `.ctb`
+- `.dat` - Level data?
 - `.graph` - Navigation graphs?
+- `.hud.bin`
+- `.imb` - Impact tables.
+- `LightTOC`
+- `.meta.xml` - Prop descriptions?
+- `.mib`
+- `.rcb.PS3`
+- `.rcm_b`
 - `.sbk` - (Magic: "KNBS")
 - `.smb`
-- `.meta.xml` - Prop descriptions?
-- `.toc`
-- `.dat` - Level data?
 - `StreamSetConfig`
-- `LightTOC`
-- `.amb` - Ambient sounds?
-- `.rcm_b`
-- `.aub`
-- `.mib`
+- `.toc`
+- `.tox.PS3`
+- `.uix`
+- `.vfb` - Visual effects storage
+- `.xml.PS3` - Descriptions of IGC shots. (Magic: "SEQM")
