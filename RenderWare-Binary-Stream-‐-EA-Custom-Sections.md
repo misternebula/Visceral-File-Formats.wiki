@@ -29,3 +29,82 @@ Unknown.
 This custom section stores all the mesh data needed to display an object. A RWS file can contain multiple EARS_MESHes. Each EARS_MESH can have multiple sub-meshes. Normals, triangle strip data, UVs, vertex colors, and possibly more are stored in this section.
 
 This section is always the child of a Extension section, which is the child of a Geometry section.
+
+```
+(Little Endian Header)
+4 bytes - Unknown.
+int - Data Block offset. Relative offset from the end of the LE Header.
+int - Data Block size.
+
+(Rest of the file is in Big Endian)
+
+Constant - 0xBFBFBFBF
+4 bytes - Unknown.
+int - Data Block offset. Relative offset from the end of the LE Header.
+int - Data Block size.
+4 bytes - Unknown.
+
+int - Amount of entries in the table.
+int - Amount of sub-meshes.
+
+For each entry in table:
+   8 bytes - Unknown.
+
+(Submesh Headers)
+For each submesh:
+   4 bytes - Unknown.
+   int - Size of Submesh Info Block.
+   int - Offset to Submesh Info Block from end of the LE Header.
+
+(Submesh Info Blocks)
+For each submesh:
+   Constant - 00 03 00 02
+   4 bytes - Unknown. Reappears in the Mystery Block.
+   4 bytes - Unknown.
+   int - Offset to Mesh Data Description Block
+   4 bytes - Unknown. Possibly the number of material splits.
+   4 bytes - Unknown.
+   4 bytes - Unknown. Possibly the number of material splits.
+   20 bytes - Unknown. Most likely always zeros.
+   int - Size of Mystery Block.
+   int - Offset to Mystery Block from end of the LE header.
+
+   (Mesh Data Description Block)
+   int - Size of the Vertex Data Block.
+   int - Size of each entry in the Vertex Data Block
+   8 bytes - Unknown.
+   int - Offset to the Vertex Data Block from the start of the Data Block.
+   20 bytes - Unknown.
+   int - Size of the Strip Block.
+   4 bytes - Unknown.
+   int - Offset to the Strip Block from start of the Data Block.
+   float32 - Bounding Sphere X.
+   float32 - Bounding Sphere Y.
+   float32 - Bounding Sphere Z.
+   float32 - Bounding Sphere Radius.
+
+   (A whole bunch of unknown bytes, that changes amount per-file)
+
+   (Mystery Block, most likely holds material splits?)
+   4 bytes - Unknown. Probably the number of material splits.
+   4 bytes - Unknown.
+   Constant - 0xDEADBEEF
+   (Rest of the Mystery Block is unknown)
+
+(Data Block)
+For each submesh:
+   (Strip Block)
+   List of 2 byte indices. Each strip is terminated with 0xFFFF.
+   
+   (Vertex Data Block)
+   float32 - Z position.
+   float32 - Y position.
+   float32 - X position.
+   (If normals present)
+      10 bits - Two's Complement Z Normal. (1 bit for sign, 9 bits for value. If sign is 1, result is value - 512)
+      11 bits - Two's Complement Y Normal. (1 bit for sign, 10 bits for value. If sign is 1, result is value - 1024)
+      11 bits - Two's Complement X Normal. (1 bit for sign, 10 bits for value. If sign is 1, result is value - 1024)
+   (If vertex colors present)
+      4 bytes - RGBA.
+   (Rest of Vertex Data Block contains the UVs and alpha values, but these have not been nailed down fully yet.)
+```
