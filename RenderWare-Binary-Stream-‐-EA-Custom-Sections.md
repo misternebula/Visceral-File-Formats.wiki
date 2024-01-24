@@ -94,10 +94,10 @@ For each submesh:
 
    (Inner Block is 216 bytes long)
    16 bytes - Unknown. Always 0xB5F1839E-00000010-00000074-80002060?
-   4 bytes - Unknown. Offset?
+   4 bytes - Unknown. Offset? (A)
    4 bytes - Unknown. Offset?
    8 bytes - Unknown. Always 0x52531102-8A5F5207?
-   4 bytes - Unknown. Offset?
+   4 bytes - Unknown. Offset? (Same as A?)
    8 bytes - Unknown. Always 0x52541105-5C56193F?
    4 bytes - Unknown. Offset?
    8 bytes - Unknown. Always 0x52561102-DB786CB9?
