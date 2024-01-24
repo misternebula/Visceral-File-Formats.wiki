@@ -52,14 +52,14 @@ For each entry in table:
 
 (Submesh Headers)
 For each submesh:
-   4 bytes - Unknown.
+   4 bytes - Unknown. Always 0xEA4D63EC?
    int - Size of Submesh Info Block.
    int - Offset to Submesh Info Block from end of the LE Header.
 
 (Submesh Info Blocks)
 For each submesh:
    Constant - 00 03 00 02
-   4 bytes - Unknown. Reappears in the Mystery Block.
+   4 bytes - Unknown. Always 0xB5F1839E? Reappears in the Mystery Block.
    4 bytes - Unknown.
    int - Offset to Mesh Data Description Block
    4 bytes - Unknown. Possibly the number of material splits.
