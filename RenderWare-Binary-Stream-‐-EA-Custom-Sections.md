@@ -86,10 +86,50 @@ For each submesh:
    (A whole bunch of unknown bytes, that changes amount per-file)
 
    (Mystery Block, most likely holds material splits?)
-   4 bytes - Unknown. Probably the number of material splits.
+   4 bytes - Number of inner blocks.
    4 bytes - Unknown.
    Constant - 0xDEADBEEF
-   (Rest of the Mystery Block is unknown)
+   For each inner block:
+      int - Offset to inner block from end of the LE header.
+
+   (Inner Block is 216 bytes long)
+   16 bytes - Unknown. Always 0xB5F1839E-00000010-00000074-80002060?
+   4 bytes - Unknown. Offset?
+   4 bytes - Unknown. Offset?
+   8 bytes - Unknown. Always 0x52531102-8A5F5207?
+   4 bytes - Unknown. Offset?
+   8 bytes - Unknown. Always 0x52541105-5C56193F?
+   4 bytes - Unknown. Offset?
+   8 bytes - Unknown. Always 0x52561102-DB786CB9?
+   4 bytes - Unknown. Offset?
+   8 bytes - Unknown. Always 0x52579101-DF4736E3?
+   4 bytes - Unknown. Offset?
+   8 bytes - Unknown. Always 0x52580101-05A01302?
+   4 bytes - Unknown. Offset?
+   8 bytes - Unknown. Always 0x525A1102-FB6EEC34?
+   4 bytes - Unknown. Offset?
+   8 bytes - Unknown. Always 0x525B1102-41F5A2B1?
+   4 bytes - Unknown. Offset?
+   8 bytes - Unknown. Always 0x52480102-C2A64F8C?
+   4 bytes - Unknown. Offset?
+   8 bytes - Unknown. Always 0x5300130E-1411C4EB?
+   4 bytes - Unknown. Offset?
+   8 bytes - Unknown. Always 0x5300130E-FA7ABA8A?
+   4 bytes - Unknown. Offset?
+   8 bytes - Unknown. Always 0x5300130E-54787C22?
+   4 bytes - Unknown. Offset?
+   8 bytes - Unknown. Always 0x5300130E-3B01A82E?
+   4 bytes - Unknown. Offset?
+   8 bytes - Unknown. Always 0x5300130E-F7EB37A0?
+   4 bytes - Unknown. Offset?
+   8 bytes - Unknown. Always 0x5300130E-FE45521E?
+   4 bytes - Unknown. Offset?
+   8 bytes - Unknown. Always 0x5300130E-368DA23D?
+   4 bytes - Unknown. Offset?
+   8 bytes - Unknown. Always 0x5300130E-B4DDB76D?
+   4 bytes - Unknown. Offset?
+
+   (Rest of the Mystery Block is unknown. Mix of 0xEDEDEDED, 1.0 and 0.75, and hashes?)
 
 (Data Block)
 For each submesh:
