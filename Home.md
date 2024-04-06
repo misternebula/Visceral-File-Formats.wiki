@@ -26,7 +26,7 @@
 - `.mib`
 - `.rcb.PS3`
 - `.rcm_b`
-- `.sbk` - (Magic: "KNBS")
+- `.sbk` - (Magic: "KNBS") Sound bank files.
 - `.smb`
 - `StreamSetConfig`
 - `.toc`
