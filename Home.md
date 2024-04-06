@@ -11,26 +11,26 @@
 
 ## Unknown
 - `.acs.PS3` - Something to do with collision.
-- `.alb`
+- `.alb` - Something to do with dialog, always in folders named "alias".
 - `.amb` - Ambient sounds?
 - `.aub`
 - `.bbn.PS3` - Bone bindings
 - `.bnk.PS3`
-- `.ctb`
+- `.ctb` - NPC chatter bank?
 - `.dat` - Level data?
 - `.graph` - Navigation graphs?
-- `.hud.bin`
+- `.hud.bin` - HUD files?
 - `.imb` - Impact tables.
 - `LightTOC`
 - `.meta.xml` - Prop descriptions?
-- `.mib`
+- `.mib` - Audio mixing?
 - `.rcb.PS3`
-- `.rcm_b`
+- `.rcm_b` - In folders named "audioscripts\char\voc".
 - `.sbk` - (Magic: "KNBS") Sound bank files.
 - `.smb`
 - `StreamSetConfig`
-- `.toc`
-- `.tox.PS3`
-- `.uix`
+- `.toc` - Stream table of contents?
+- `.tox.PS3` - (Magic: "1BOT") Something to do with movie files.
+- `.uix` - Something to do with UI.
 - `.vfb` - Visual effects storage
 - `.xml.PS3` - Descriptions of IGC shots. (Magic: "SEQM")
