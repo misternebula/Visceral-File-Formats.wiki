@@ -8,6 +8,7 @@
 - `.txd` - Texture dictionaries.
 - `.hko.PS3`, `.hkt.PS3` - Havok collision data.
 - `.str` - Generic container
+- `.uix` - (Magic: "uixf") EA APT UI scripts.
 
 ## Unknown
 - `.acs.PS3` - Something to do with collision.
@@ -32,6 +33,5 @@
 - `StreamSetConfig`
 - `.toc` - Stream table of contents?
 - `.tox.PS3` - (Magic: "1BOT") Something to do with movie files.
-- `.uix` - (Magic: "uixf") Something to do with UI.
 - `.vfb` - Visual effects storage
 - `.xml.PS3` - Descriptions of IGC shots. (Magic: "SEQM")
