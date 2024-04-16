@@ -32,6 +32,6 @@
 - `StreamSetConfig`
 - `.toc` - Stream table of contents?
 - `.tox.PS3` - (Magic: "1BOT") Something to do with movie files.
-- `.uix` - Something to do with UI.
+- `.uix` - (Magic: "uixf") Something to do with UI.
 - `.vfb` - Visual effects storage
 - `.xml.PS3` - Descriptions of IGC shots. (Magic: "SEQM")
