@@ -33,7 +33,5 @@ float - X scale
 float - Y scale
 float - Z scale
 float - W scale (unknown)
-
-
 ```
 
