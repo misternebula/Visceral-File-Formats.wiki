@@ -6,7 +6,7 @@
 - `.mus` and `.msb` - Music tracks.
 - `.LH2` - [String localization.](LH2)
 - `.txd` - Texture dictionaries.
-- `.hko.PS3`, `.hkt.PS3` - Havok collision data.
+- `.hko.PS3`, `.hkt.PS3` - [Havok collision data](Havok-Collision-Files).
 - `.str` - Generic container
 - `.uix` - (Magic: "uixf") EA APT UI scripts.
 
