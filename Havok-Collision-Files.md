@@ -26,9 +26,16 @@ For each face:
 ## HKBoxShape
 
 ```
-12 bytes - Unknown
+- hkReferencedObject : 
+uint16 - memSizeAndFlags
+int16 - referenceCount
+
+- hkShape : 
+ulong - userData
+
+- hkBoxShape:
 float - Convex Radius
-4 bytes - Unknown
+(Padding to 16 byte alignment)
 float - X scale
 float - Y scale
 float - Z scale
