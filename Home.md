@@ -16,7 +16,7 @@
 - `.amb` - Ambient sounds?
 - `.aub`
 - `.bbn.PS3` - Bone bindings
-- `.bnk.PS3` - Something to do with animations
+- `.bnk.PS3` - Animation Bank
 - `.ctb` - NPC chatter bank?
 - `.dat` - Level data?
 - `.graph` - Navigation graphs?
