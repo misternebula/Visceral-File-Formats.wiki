@@ -7,6 +7,7 @@
 - `.LH2` - [String localization.](LH2)
 - `.txd` - Texture dictionaries.
 - `.hko.PS3`, `.hkt.PS3` - [Havok collision data](Havok-Collision-Files).
+- `.sbk` - (Magic: "KNBS") Sound bank files.
 - `.str` - Generic container
 - `.uix` - (Magic: "uixf") EA APT UI scripts.
 
@@ -28,7 +29,6 @@
 - `.mib` - Audio mixing?
 - `.rcb.PS3`
 - `.rcm_b` - In folders named "audioscripts\char\voc".
-- `.sbk` - (Magic: "KNBS") Sound bank files.
 - `.smb` - Lists .exa.snu files that can be played in certain areas/levels?
 - `StreamSetConfig`
 - `.toc` - Stream table of contents?
