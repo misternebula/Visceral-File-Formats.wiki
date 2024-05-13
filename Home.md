@@ -29,7 +29,7 @@
 - `.rcb.PS3`
 - `.rcm_b` - In folders named "audioscripts\char\voc".
 - `.sbk` - (Magic: "KNBS") Sound bank files.
-- `.smb`
+- `.smb` - Lists .exa.snu files that can be played in certain areas/levels?
 - `StreamSetConfig`
 - `.toc` - Stream table of contents?
 - `.tox.PS3` - (Magic: "1BOT") Something to do with movie files.
