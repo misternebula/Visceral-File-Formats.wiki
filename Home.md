@@ -23,7 +23,7 @@
 - `.graph` - Navigation graphs?
 - `.hud.bin` - HUD files?
 - `.imb` - Impact tables.
-- `.inf` - Font files. Doesn't contain the actual graphics.
+- `.inf` - (Magic: "FONT") Font files. Doesn't contain the actual graphics.
 - `LightTOC`
 - `.meta.xml` - Prop descriptions?
 - `.mib` - Audio mixing?
