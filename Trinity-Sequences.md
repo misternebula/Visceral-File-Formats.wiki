@@ -8,7 +8,7 @@ int32 - File format version, is 3 in TSG and GF1.
 int32 - ID
 Vector4 - LocalToWorld transform.
 Vector4 - LocalToWorld rotation.
-bool - Kill VFX at end.
+bool32 - Kill VFX at end.
 128 bytes - Sequence name.
 int32 - Sequence size.
 float - End time.
