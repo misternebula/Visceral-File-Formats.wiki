@@ -1,5 +1,3 @@
-# Welcome to the TSG-File-Formats wiki!
-
 ## Known
 - `.dff.PS3.preinstanced` and `.rws.PS3.preinstanced` - [Mesh Storage.](RenderWare-Binary-Stream-‐-EA-Custom-Sections)
 - `.exa.snu` - Voicelines.
