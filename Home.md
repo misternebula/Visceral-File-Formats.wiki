@@ -10,6 +10,7 @@
 - `.sbk` - (Magic: "KNBS") Sound bank files.
 - `.str` - Generic container
 - `.uix` - (Magic: "uixf") EA APT UI scripts.
+- `.xml.PS3` - (Magic: "SEQM") [Descriptions of IGC shots.](Trinity-Sequences)
 
 ## Unknown
 - `.acs.PS3` - Something to do with collision.
@@ -34,4 +35,3 @@
 - `.toc` - Stream table of contents?
 - `.tox.PS3` - (Magic: "1BOT") Something to do with movie files.
 - `.vfb` - Visual effects storage
-- `.xml.PS3` - Descriptions of IGC shots. (Magic: "SEQM")
