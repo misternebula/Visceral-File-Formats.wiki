@@ -8,7 +8,7 @@ int32 - File size
 8 bytes - Unknown.
 int32 - Pointer to seqb.
 
-(0xEB padding until seqb)
+(0xBB padding until seqb)
 
 Constant magic - 73 65 71 62 ("seqb")
 int32 - File format version, is 3 in TSG and GF1.
@@ -20,6 +20,8 @@ bool32 - Kill VFX at end.
 int32 - Sequence size.
 float - End time.
 int32 - Offset to start of opcodes (from seqb).
+
+(0xBB padding until operations)
 
 (Rest of file is the list of operations, in the form of:)
 
