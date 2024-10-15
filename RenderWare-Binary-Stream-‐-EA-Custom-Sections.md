@@ -83,10 +83,14 @@ For each submesh:
    float32 - Bounding Sphere Z.
    float32 - Bounding Sphere Radius.
 
+   48(?) bytes - Unknown.
+
    For each material split:
       int - Number of indices (including 0xFFFF restarts)
       28 bytes - Unknown.
       4 bytes - Offset from start of strip block? (Different on last split?)
+
+   52(?) bytes - Unknown.
 
    (Mystery Block, most likely holds material splits?)
    4 bytes - Number of inner blocks.
