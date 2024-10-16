@@ -1,6 +1,7 @@
 ## Known
 - `.dff.PS3.preinstanced` and `.rws.PS3.preinstanced` - [Mesh Storage.](RenderWare-Binary-Stream-‐-EA-Custom-Sections)
 - `.exa.snu` - Voicelines.
+- `.meta.xml` - [MetaModel files.](Meta-Models)
 - `.mus` and `.msb` - Music tracks.
 - `.LH2` - [String localization.](LH2)
 - `.txd` - Texture dictionaries.
@@ -24,7 +25,6 @@
 - `.imb` - Impact tables.
 - `.inf` - (Magic: "FONT") Font files. Doesn't contain the actual graphics.
 - `LightTOC`
-- `.meta.xml` - Prop descriptions?
 - `.mib` - Audio mixing?
 - `.rcb.PS3`
 - `.rcm_b` - In folders named "audioscripts\char\voc".
