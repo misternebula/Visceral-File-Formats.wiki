@@ -1,0 +1,61 @@
+# Meta Models
+
+## File Format
+
+```
+
+(Header)
+Constant - 0x4D4D646C "MMdl" magic.
+int - File format version. 0xA for TSG and GF1, 0xE for GF2
+int - File size.
+int - Flags. (Unknown purpose)
+16 bytes - GUID
+int - Asset Offset
+int - State Offset
+int - Variable Offset
+int - Attribute Offset
+int - Predicate Offset
+int - Object Offset
+int - Attribute data
+int - User data
+short - Number of Assets
+short - Number of States
+short - Number of Variables
+short - Number of Attributes
+short - Number of Predicates
+short - Number of Parts
+
+(Assets)
+For each asset:
+   4 bytes - Name hash
+   4 bytes - Path hash
+   4 bytes - Type ID (hash?)
+   16 bytes - GUID
+   int - User data
+
+(States)
+For each state:
+   4 bytes - Class ID hash.
+   int - Pointer to Class Name (from start of file)
+   int - Pointer to State Name
+   int - Attributes pointer
+   short - Number of attributes.
+   short - Object Type.
+   int - Part pointer.
+   int - Predicate pointer.
+   short - Number of parts.
+   short - Number of predicates.
+
+(Variables)
+For each variable:
+   int - Pointer to Variable Name.
+   4 bytes - Variable ID (Hash?)
+   short - Value Type
+
+(Attributes)
+
+(Predicates)
+
+(Objects)
+   
+```
