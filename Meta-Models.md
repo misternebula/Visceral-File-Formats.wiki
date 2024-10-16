@@ -80,3 +80,14 @@ MM_SIMPLE_PART_OBJECT    = 0x2
 MM_METAMODEL_PART_OBJECT = 0x4
 MM_ENTITY_PART_OBJECT    = 0x8
 ```
+### CompareOp
+```
+PRED_BOGUS     = -1
+PRED_GT        = 0x0
+PRED_LT        = 0x1
+PRED_GE        = 0x2
+PRED_LE        = 0x3
+PRED_EQ        = 0x4
+PRED_NEQ       = 0x5
+PRED_AND_OR_EQ = 0x6
+```
