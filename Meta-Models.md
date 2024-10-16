@@ -61,3 +61,14 @@ For each variable:
 (Objects)
    
 ```
+## Enums
+### ValueType
+```
+MM_VALUE_TYPE_BOGUS  = 0x0
+MM_VALUE_TYPE_BOOL   = 0x1
+MM_VALUE_TYPE_UINT32 = 0x2
+MM_VALUE_TYPE_FLOAT  = 0x4
+MM_VALUE_TYPE_STRING = 0x8
+MM_VALUE_TYPE_ASSET  = 0x10
+MM_VALUE_TYPE_MATRIX = 0x20
+```
