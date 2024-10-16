@@ -3,7 +3,6 @@
 ## File Format
 
 ```
-
 (Header)
 Constant - 0x4D4D646C "MMdl" magic.
 int - File format version. 0xA for TSG and GF1, 0xE for GF2
