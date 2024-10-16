@@ -9,6 +9,9 @@ int - File format version. 0xA for TSG and GF1, 0xE for GF2
 int - File size.
 int - Flags. (Unknown purpose)
 16 bytes - GUID
+4 bytes - Hashed Name
+4 bytes - Hashed Path
+4 bytes - Hashed Source Path
 int - Asset Offset
 int - State Offset
 int - Variable Offset
