@@ -1,6 +1,5 @@
 ## Known
-- `.alb` - Dialogue alias bank - links chatter ids to text/audio.
-- `.ctb` - NPC chatter bank.
+- `.alb` and `.ctb` - [NPC Chatter.](NPC-Chatter)
 - `.dff.PS3.preinstanced` and `.rws.PS3.preinstanced` - [Mesh Storage.](RenderWare-Binary-Stream-‐-EA-Custom-Sections)
 - `.exa.snu` - Voicelines.
 - `.meta.xml` - [MetaModel files.](Meta-Models)
