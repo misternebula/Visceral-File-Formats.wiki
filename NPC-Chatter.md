@@ -1,4 +1,4 @@
-# Meta Models
+# NPC Chatter
 
 ## `.ctb` - Chatter Bank
 
