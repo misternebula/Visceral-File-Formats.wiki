@@ -6,7 +6,7 @@
 
 ```
 
-## .`alb` - Audio Linking Bank(?)
+## .`alb` - Alias Bank
 
 ```
 
