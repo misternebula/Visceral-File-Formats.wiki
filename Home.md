@@ -26,6 +26,7 @@
 - `.inf` - (Magic: "FONT") Font files. Doesn't contain the actual graphics.
 - `LightTOC`
 - `.mib` - Audio mixing?
+- `.occ.toc` - Something to do with occlusion?
 - `.rcb.PS3`
 - `.rcm_b` - In folders named "audioscripts\char\voc".
 - `.smb` - Lists .exa.snu files that can be played in certain areas/levels?
