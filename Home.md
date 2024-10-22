@@ -1,4 +1,6 @@
 ## Known
+- `.alb` - Dialogue alias bank.
+- `.ctb` - NPC chatter bank.
 - `.dff.PS3.preinstanced` and `.rws.PS3.preinstanced` - [Mesh Storage.](RenderWare-Binary-Stream-‐-EA-Custom-Sections)
 - `.exa.snu` - Voicelines.
 - `.meta.xml` - [MetaModel files.](Meta-Models)
@@ -13,12 +15,10 @@
 
 ## Unknown
 - `.acs.PS3` - Something to do with collision.
-- `.alb` - Something to do with dialog, always in folders named "alias".
 - `.amb` - Ambient sounds?
 - `.aub`
 - `.bbn.PS3` - Bone bindings
 - `.bnk.PS3` - Animation Bank
-- `.ctb` - NPC chatter bank?
 - `.dat` - Level data?
 - `.graph` - Navigation graphs?
 - `.hud.bin` - HUD files?
