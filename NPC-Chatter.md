@@ -2,6 +2,8 @@
 
 ## `.ctb` - Chatter Bank
 
+Chatter Bank files define which lines of dialogue can be randomly picked from when certain events happen.
+
 ```
 
 ```
