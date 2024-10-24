@@ -1,5 +1,6 @@
 ## Known
 - `.alb` and `.ctb` - [NPC Chatter.](NPC-Chatter)
+- `.bbn.PS3` - [Bone Bindings.](Bone-Bindings)
 - `.dff.PS3.preinstanced` and `.rws.PS3.preinstanced` - [Mesh Storage.](RenderWare-Binary-Stream-‐-EA-Custom-Sections)
 - `.exa.snu` - Voicelines.
 - `.meta.xml` - [MetaModel files.](Meta-Models)
@@ -16,7 +17,6 @@
 - `.acs.PS3` - Something to do with collision.
 - `.amb` - Ambient sounds?
 - `.aub`
-- `.bbn.PS3` - Bone bindings
 - `.bnk.PS3` - Animation Bank
 - `.dat` - Level data?
 - `.graph` - Navigation graphs?
