@@ -20,4 +20,7 @@ int - Offset to start of bone names.
    uint - SDBM hash of bone name.
    4 bytes - Unknown.
    4 bytes - Unknown.
+
+[Strings]
+List of all the strings used above, each terminated with 0x00. Padded with 0x00 to 16 byte alignment.
 ```
