@@ -6,6 +6,7 @@
 - `.meta.xml` - [MetaModel files.](Meta-Models)
 - `.mus` and `.msb` - Music tracks.
 - `.LH2` - [String localization.](LH2)
+- `LightTOC` - [Lighting Table of Contents](LightTOC)
 - `.txd` - Texture dictionaries.
 - `.hko.PS3`, `.hkt.PS3` - [Havok collision data](Havok-Collision-Files).
 - `.sbk` - (Magic: "KNBS") Sound bank files.
@@ -23,7 +24,6 @@
 - `.hud.bin` - HUD files?
 - `.imb` - Impact tables.
 - `.inf` - (Magic: "FONT") Font files. Doesn't contain the actual graphics.
-- `LightTOC`
 - `.mib` - Audio mixing?
 - `.occ.toc` - Something to do with occlusion?
 - `.rcb.PS3`
