@@ -91,3 +91,8 @@ PRED_EQ        = 0x4
 PRED_NEQ       = 0x5
 PRED_AND_OR_EQ = 0x6
 ```
+
+Comparison `PRED_AND_OR_EQ` is defined as:
+```
+((a & b) != 0 || a == b) & 0xFF
+```
