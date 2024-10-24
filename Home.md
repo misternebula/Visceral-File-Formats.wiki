@@ -19,7 +19,8 @@
 - `.amb` - Ambient sounds?
 - `.aub`
 - `.bnk.PS3` - Animation Bank
-- `.dat` - Level data?
+- `.bsp` - Level data stored in a K-D tree
+- `.dat` - SimGroups
 - `.graph` - Navigation graphs?
 - `.hud.bin` - HUD files?
 - `.imb` - Impact tables.
