@@ -1,0 +1,33 @@
+# Lighting TOC (.occ.toc)
+
+## File Format
+```
+4 bytes - Magic ("octc")
+uint - version
+uint - numOccluders
+int - Offset to EARS::Framework::Modules::OccluderTocEntry[numOccluders]
+```
+
+## EARS::Framework::Modules::OccluderTocEntry
+```
+int - GUID
+int - Offset to EARS::Framework::Modules::Occluder
+```
+
+## EARS::Framework::Modules::Occluder
+```
+4 bytes - Magic ("occl")
+uint - Version
+byte - type
+byte - showContainedObjects
+byte - Inverted
+byte - invertedActiveFaces
+(Padding to 8 byte alignment)
+EARS::Framework::Modules::Occluder - Occluder
+```
+
+## EARS::Framework::Modules::Occluder
+```
+float[4] - vmin
+float[4] - vmax
+```
