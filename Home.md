@@ -3,10 +3,11 @@
 - `.bbn.PS3` - [Bone Bindings.](Bone-Bindings)
 - `.dff.PS3.preinstanced` and `.rws.PS3.preinstanced` - [Mesh Storage.](RenderWare-Binary-Stream-‐-EA-Custom-Sections)
 - `.exa.snu` - Voicelines.
-- `.meta.xml` - [MetaModel files.](Meta-Models)
-- `.mus` and `.msb` - Music tracks.
 - `.LH2` - [String localization.](LH2)
 - `LightTOC` - [Lighting Table of Contents](LightTOC)
+- `.meta.xml` - [MetaModel files.](Meta-Models)
+- `.mus` and `.msb` - Music tracks.
+- `.occ.toc` - [Occlusion Table of Contents](Occlusion-TOC)
 - `.txd` - Texture dictionaries.
 - `.hko.PS3`, `.hkt.PS3` - [Havok collision data](Havok-Collision-Files).
 - `.sbk` - (Magic: "KNBS") Sound bank files.
@@ -26,7 +27,6 @@
 - `.imb` - Impact tables.
 - `.inf` - (Magic: "FONT") Font files. Doesn't contain the actual graphics.
 - `.mib` - Audio mixing?
-- `.occ.toc` - Something to do with occlusion?
 - `.rcb.PS3`
 - `.rcm_b` - In folders named "audioscripts\char\voc".
 - `.smb` - Lists .exa.snu files that can be played in certain areas/levels?
