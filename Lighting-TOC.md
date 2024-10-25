@@ -23,10 +23,10 @@ byte - showContainedObjects
 byte - Inverted
 byte - invertedActiveFaces
 (Padding to 8 byte alignment)
-EARS::Framework::Modules::Occluder - Occluder
+EARS::Framework::Modules::OccluderAABB - aabb
 ```
 
-## EARS::Framework::Modules::Occluder
+## EARS::Framework::Modules::OccluderAABB
 ```
 float[4] - vmin
 float[4] - vmax
