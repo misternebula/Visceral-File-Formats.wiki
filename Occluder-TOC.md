@@ -1,4 +1,4 @@
-# Lighting TOC (.occ.toc)
+# Occluder TOC (.occ.toc)
 
 ## File Format
 ```
