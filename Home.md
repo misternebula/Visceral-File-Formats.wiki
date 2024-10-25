@@ -7,7 +7,7 @@
 - `LightTOC` - [Lighting Table of Contents](LightTOC)
 - `.meta.xml` - [MetaModel files.](Meta-Models)
 - `.mus` and `.msb` - Music tracks.
-- `.occ.toc` - [Occlusion Table of Contents](Occlusion-TOC)
+- `.occ.toc` - [Occlusion Table of Contents](Occluder-TOC)
 - `.txd` - Texture dictionaries.
 - `.hko.PS3`, `.hkt.PS3` - [Havok collision data](Havok-Collision-Files).
 - `.sbk` - (Magic: "KNBS") Sound bank files.
