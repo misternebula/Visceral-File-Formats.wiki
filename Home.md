@@ -3,7 +3,7 @@
 - `.bbn.PS3` - [Bone Bindings.](Bone-Bindings)
 - `.dff.PS3.preinstanced` and `.rws.PS3.preinstanced` - [Mesh Storage.](RenderWare-Binary-Stream-‐-EA-Custom-Sections)
 - `.exa.snu` - Voicelines.
-- `.LH2` - [String localization.](LH2)
+- `.LH2` - [LocoHasho2 localisation files.](LH2)
 - `LightTOC` - [Lighting Table of Contents](LightTOC)
 - `.meta.xml` - [MetaModel files.](Meta-Models)
 - `.mus` and `.msb` - Music tracks.
