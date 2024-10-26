@@ -8,7 +8,7 @@ This file holds translation data.
 struct EARS::Locale::LocoHasho2_File
 {
   EARS::Locale::LocoHasho2_Header m_Hdr;
-  // Followed by translation data
+  // Followed by hashes and strings, pointed to by the header.
 };
 
 struct EARS::Locale::LocoHasho2_Header
