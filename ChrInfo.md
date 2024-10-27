@@ -31,7 +31,7 @@ struct EA::CCT::Skeleton
   char *skeletonName; // Null terminated string
   int numBones;
   EA::CCT::Bone *bones;
-  float (*invBindMats)[4][4]; // AKA pointer to start of matrix list, each matrix is 64 bytes and there are numBones matrices.
+  float (*invBindMats)[4][4]; // Each matrix is 64 bytes and there are numBones matrices.
   ChrCntl_IndexLookupEntry_s *boneIndexLookupTable;
 };
 
