@@ -9,7 +9,7 @@
 - `.meta.xml` - [MetaModel files.](Meta-Models)
 - `.mus` and `.msb` - Music tracks.
 - `.occ.toc` - [Occlusion Table of Contents](Occluder-TOC)
-- `.rcb.PS3`
+- `.rcb.PS3` - [Character Information](ChrInfo)
 - `.sbk` - (Magic: "KNBS") Sound bank files.
 - `.str` - Generic container
 - `.txd` - Texture dictionaries.
