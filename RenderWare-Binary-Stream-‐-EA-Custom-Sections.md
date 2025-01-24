@@ -133,14 +133,104 @@ For each submesh:
    List of 2 byte indices. Each strip is terminated with 0xFFFF.
    
    (Vertex Data Block)
-   float32 - Z position.
-   float32 - Y position.
-   float32 - X position.
-   (If normals present)
-      10 bits - Two's Complement Z Normal. (1 bit for sign, 9 bits for value. If sign is 1, result is value - 512)
-      11 bits - Two's Complement Y Normal. (1 bit for sign, 10 bits for value. If sign is 1, result is value - 1024)
-      11 bits - Two's Complement X Normal. (1 bit for sign, 10 bits for value. If sign is 1, result is value - 1024)
-   (If vertex colors present)
-      4 bytes - RGBA.
-   (Rest of Vertex Data Block contains the UVs and alpha values, but these have not been nailed down fully yet.)
+   See "Vertex data" below.
 ```
+
+### Vertex data
+
+| Entry size  | Position (12 bytes) | Normal (4 bytes) | Tangent (4 bytes) | ??? (20 bytes) | Color (4 bytes) | UV0 (8 bytes) | UV1 (8 bytes) |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| 24 bytes  | ✔️ |  |  |  | ✔️ | ✔️ |  |
+| 28 bytes  | ✔️ | ✔️ |  |  | ✔️ | ✔️ |  |
+| 36 bytes  | ✔️ | ✔️ |  |  | ✔️ | ✔️ | ✔️ |
+| 40 bytes  | ✔️ | ✔️ | ✔️ |  | ✔️ | ✔️ | ✔️ |
+| 48 bytes  | ✔️ | ✔️ |  | ✔️ | ✔️ | ✔️ |  |
+| 56 bytes  | ✔️ | ✔️ |  | ✔️ | ✔️ | ✔️ | ✔️ |
+
+### Position
+
+> [!NOTE]  
+> Renderware uses a right-handed coordinate system, with +Y being up.
+
+Stored as 3 4-byte floats, in the order of X, Y, Z.
+
+### Normal
+
+Normals are packed into a 4-byte value. 
+- 10 bits - Two's Complement Z Normal. (1 bit for sign, 9 bits for value. If sign is 1, result is value - 512)
+- 11 bits - Two's Complement Y Normal. (1 bit for sign, 10 bits for value. If sign is 1, result is value - 1024)
+- 11 bits - Two's Complement X Normal. (1 bit for sign, 10 bits for value. If sign is 1, result is value - 1024)
+
+C# code for extracting the normal vector components:
+```cs
+var nZ = (normalContainer & 0xFFC00000) >> 22;
+var nY = (normalContainer & 0x003FF800) >> 11;
+var nX = (normalContainer & 0x000007FF);
+
+if ((nZ & 512) != 0)
+{
+	nZ &= 511;
+	nZ -= 512;
+}
+
+if ((nY & 1024) != 0)
+{
+	nY &= 1023;
+	nY -= 1024;
+}
+
+if ((nX & 1024) != 0)
+{
+	nX &= 1023;
+	nX -= 1024;
+}
+
+var fnX = nX / 1023f;
+var fnY = nY / 1023f;
+var fnZ = nZ / 511f;
+
+vertex.Normal = new Vector3(fnX, fnY, fnZ);
+```
+
+### Tangent
+
+Similar to normals, except X uses 11 bits, Y uses 12 bits, and Z uses 9 bits.
+
+C# code for extracting the tangent vector components:
+```cs
+var tZ = (tangentContainer & 0b11111111100000000000000000000000) >> 23;
+var tY = (tangentContainer & 0b00000000011111111111100000000000) >> 11;
+var tX = (tangentContainer & 0b00000000000000000000011111111111);
+
+if ((tZ & 256) != 0)
+{
+	tZ &= 255;
+	tZ -= 256;
+}
+
+if ((tY & 2048) != 0)
+{
+	tY &= 2047;
+	tY -= 2048;
+}
+
+if ((tX & 1024) != 0)
+{
+	tX &= 1023;
+	tX -= 1024;
+}
+
+vertex.Tangent = new Vector3(tX / 1023f, tY / 2047f, tZ / 255f);
+```
+
+### ???
+
+No idea. Uses 20 bytes.
+
+### Color
+
+Stored as 4 bytes, as RGBA.
+
+### UV
+
+Stored as two 4-byte floats, X and 1 - Y.
