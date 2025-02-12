@@ -1,21 +1,21 @@
 ## Known
-- `.alb` and `.ctb` - [NPC Chatter.](NPC-Chatter)
-- `.bbn.PS3` - [Bone Bindings.](Bone-Bindings)
-- `.dff.PS3.preinstanced` and `.rws.PS3.preinstanced` - [Mesh Storage.](RenderWare-Binary-Stream-‐-EA-Custom-Sections)
-- `.exa.snu` - Voicelines.
-- `.hko.PS3`, `.hkt.PS3` - [Havok collision data](Havok-Collision-Files).
-- `.imb` - [Impact tables.](Impact-Tables)
-- `.LH2` - [LocoHasho2 localisation files.](LH2)
+- `.alb` and `.ctb` - [NPC Chatter](NPC-Chatter)
+- `.bbn.PS3` - [Bone Bindings](Bone-Bindings)
+- `.dff.PS3.preinstanced` and `.rws.PS3.preinstanced` - [Mesh Storage](RenderWare-Binary-Stream-‐-EA-Custom-Sections)
+- `.exa.snu` - Voicelines
+- `.hko.PS3`, `.hkt.PS3` - [Havok collision data](Havok-Collision-Files)
+- `.imb` - [Impact tables](Impact-Tables)
+- `.LH2` - [LocoHasho2 localisation files](LH2)
 - `LightTOC` - [Lighting Table of Contents](LightTOC)
-- `.meta.xml` - [MetaModel files.](Meta-Models)
-- `.mus` and `.msb` - Music tracks.
+- `.meta.xml` - [MetaModel files](Meta-Models)
+- `.mus` and `.msb` - Music tracks
 - `.occ.toc` - [Occlusion Table of Contents](Occluder-TOC)
 - `.rcb.PS3` - [Character Information](ChrInfo)
-- `.sbk` - (Magic: "KNBS") Sound bank files.
+- `.sbk` - (Magic: "KNBS") Sound bank files
 - `.str` - Generic container
-- `.txd` - Texture dictionaries.
-- `.uix` - (Magic: "uixf") EA APT UI scripts.
-- `.xml.PS3` - (Magic: "SEQM") [Descriptions of IGC shots.](Trinity-Sequences)
+- `.txd` - Texture dictionaries
+- `.uix` - (Magic: "uixf") EA APT UI scripts
+- `.xml.PS3` - (Magic: "SEQM") [Descriptions of IGC shots](Trinity-Sequences)
 
 ## Unknown
 - `.acs.PS3` - Something to do with collision.
