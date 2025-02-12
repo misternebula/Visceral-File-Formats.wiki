@@ -5,7 +5,7 @@
 struct __cppobj ImpactTableResourceHeader
 {
   unsigned int m_id;
-  int16 m_version;
+  int16 m_version; // 2 in TSG
   unsigned __int16 m_numImpactTypes;
   unsigned __int16 m_numSurfaceTypes;
   unsigned __int16 m_numVfxGuids;
