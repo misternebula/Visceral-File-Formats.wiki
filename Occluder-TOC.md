@@ -12,6 +12,7 @@ int - Offset to EARS::Framework::Modules::OccluderTocEntry[numOccluders]
 ```
 int - GUID
 int - Offset to EARS::Framework::Modules::Occluder
+int - Unknown (always 1?)
 ```
 
 ## EARS::Framework::Modules::Occluder
@@ -22,6 +23,7 @@ byte - type
 byte - showContainedObjects
 byte - Inverted
 byte - invertedActiveFaces
+(possibly more? there's an 0x01 after invertedActiveFaces)
 (Padding to 8 byte alignment)
 EARS::Framework::Modules::OccluderAABB - aabb
 ```
