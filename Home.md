@@ -4,7 +4,7 @@
 - `.dff.PS3.preinstanced` and `.rws.PS3.preinstanced` - [Mesh Storage.](RenderWare-Binary-Stream-‐-EA-Custom-Sections)
 - `.exa.snu` - Voicelines.
 - `.hko.PS3`, `.hkt.PS3` - [Havok collision data](Havok-Collision-Files).
-- `.imb` - [Impact tables.](Impact-Tables).
+- `.imb` - [Impact tables.](Impact-Tables)
 - `.LH2` - [LocoHasho2 localisation files.](LH2)
 - `LightTOC` - [Lighting Table of Contents](LightTOC)
 - `.meta.xml` - [MetaModel files.](Meta-Models)
