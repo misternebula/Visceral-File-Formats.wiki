@@ -1,4 +1,4 @@
-# Impact Tables (.occ.toc)
+# Impact Tables (.imb)
 
 ## ImpactTableResourceHeader
 ```cpp
