@@ -59,7 +59,7 @@ For each submesh:
 (Submesh Info Blocks)
 For each submesh:
    Constant - 0x00030002
-   4 bytes - Unknown. One of { FB37683B, 0628A186, 72127102, B5F1839E, B5F8FBF2, 24D26B66, 98FB7BC2, CB2E2E91, 8BD0DD9C, FA9AD6B7, 7A274CDC, E73DD999 } Reappears in the Mystery Block.
+   4 bytes - Hash of the shader used. (See below.)
    4 bytes - Unknown.
    int - Offset to Mesh Data Description Block
    4 bytes - Unknown. Possibly the number of material splits.
@@ -92,7 +92,7 @@ For each submesh:
 
    52(?) bytes - Unknown.
 
-   (Mystery Block, most likely holds material splits?)
+   (Mystery Block, most likely holds shader arguments?)
    4 bytes - Number of inner blocks.
    4 bytes - Unknown.
    Constant - 0xDEADBEEF
@@ -100,7 +100,7 @@ For each submesh:
       int - Offset to inner block from end of the LE header.
 
    (Inner Block)
-   4 bytes - Unknown. Same as in Submesh Info Block.
+   4 bytes - Shader hash.
    12 bytes - Unknown. Same in both blocks.
    4 bytes - Unknown. Offset?
    4 bytes - Unknown. Offset?
@@ -135,6 +135,21 @@ For each submesh:
    (Vertex Data Block)
    See "Vertex data" below.
 ```
+
+### Shaders
+
+| Hash | Name | Description |
+| ---- | ---- | ----|
+| 3052993522 | simpsons_rigid_multitone | |
+| 2345721244 | simpsons_rigid_normalmap | |
+| 3879590297 | simpsons_vfx_rigid_textured | |
+| 4204451511 | simpsons_chocolate | |
+| 1833805541 | simpsons_projtex | |
+| 1833805541 | simpsons_projtex | |
+| 1833805541 | simpsons_projtex | |
+| 1833805541 | simpsons_projtex | |
+| 1833805541 | simpsons_projtex | |
+| 1833805541 | simpsons_projtex | |
 
 ### Vertex data
 
