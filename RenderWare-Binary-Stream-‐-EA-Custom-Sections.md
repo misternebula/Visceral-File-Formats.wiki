@@ -143,24 +143,24 @@ For each submesh:
 |  616457829 | simpsons_aa                    | |
 |  370176742 | simpsons_aa_col                | |
 |  494099328 | simpsons_aa_row                | |
-| 4204451511 | simpsons_chocolate             | |
-| 3450081058 | simpsons_edge                  | |
+| 4204451511 | simpsons_chocolate             | Used for the chocolate rivers in Land of Chocolate. |
+| 3450081058 | simpsons_edge                  | Post-processing edge detection. |
 | 2947266146 | simpsons_edgeAA                | |
 | 4214712379 | simpsons_flipbook              | |
 | 1833805541 | simpsons_projtex               | |
-|  103326086 | simpsons_rigid                 | |
+|  103326086 | simpsons_rigid                 | Single palette lookup texture. |
 | 3052503966 | simpsons_rigid_dualtextured    | |
 | 1913811202 | simpsons_rigid_dualtextured_uv | |
-| 3408801425 | simpsons_rigid_gloss           | |
-| 3052993522 | simpsons_rigid_multitone       | |
-| 2345721244 | simpsons_rigid_normalmap       | |
-| 2566618050 | simpsons_rigid_textured        | |
-| 1551361698 | simpsons_skin                  | |
+| 3408801425 | simpsons_rigid_gloss           | Gloss texture lookup. |
+| 3052993522 | simpsons_rigid_multitone       | Tone lookup texture and an overlay texture. |
+| 2345721244 | simpsons_rigid_normalmap       | Texture and a normal map. |
+| 2566618050 | simpsons_rigid_textured        | Single texture lookup. |
+| 1551361698 | simpsons_skin                  | Single palette lookup texture. |
 | 3487979906 | simpsons_skin_dualtextured     | |
 | 2866759198 | simpsons_skin_dualtextured_uv  | |
 | 2596055507 | simpsons_skin_flipbook         | |
-| 3120040365 | simpsons_skin_gloss            | |
-| 2084877734 | simpsons_skin_textured         | |
+| 3120040365 | simpsons_skin_gloss            | Gloss texture lookup. |
+| 2084877734 | simpsons_skin_textured         | Single texture lookup. |
 | 2049395932 | simpsons_sky                   | Used for skybox materials. |
 |  617769830 | simpsons_uv                    | |
 | 3879590297 | simpsons_vfx_rigid_textured    | |
