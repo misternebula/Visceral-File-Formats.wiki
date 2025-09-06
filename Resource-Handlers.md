@@ -1,73 +1,79 @@
-| Identifier  | Class | GF1 | GF2 |
-| ------------- | ------------- | ------------- | ------------- |
-| `AMX`  | AudioDataManager 			| ✅ | ✅ |
+| Identifier  | Class | GF1 | GF2 | TSG |
+| ------------- | ------------- | ------------- | -- | -- |
+| `ACS`  | ??? 			                |    |    | ✅ |
+| `AMX`  | AudioDataManager 			| ✅ | ✅ | ✅ |
 | `APX`  | AptResourceManager 			|    | ✅ |
-| `AUC`  | AudioDataManager		   	| ✅ | ✅ |
+| `AUC`  | AudioDataManager		   	| ✅ | ✅ | ✅ |
+| `BBN`  | ??? 			                |    |    | ✅ |
 | `BricknMortarRes` | BuildingManager  		| ✅ | ✅ |
-| `BNK`  | CCTDataManager                  	| ✅ | ✅ |
-| `BSP`  | SceneManager                    	| ✅ |    |
-| `BST`  | SMResourceHandler                    |    | ✅ |
-| `CEC`  | ControllerDataManager           	| ✅ | ✅ |
-| `CHT`  | ChatterResourceHandler          	| ✅ |    |
+| `BNK`  | CCTDataManager                  	| ✅ | ✅ | ✅ |
+| `BSP`  | SceneManager                    	| ✅ |    | ✅ |
+| `BST`  | SMResourceHandler                    |    | ✅ | ✅ |
+| `CEC`  | ControllerDataManager           	| ✅ | ✅ | ✅ |
+| `CHA`  | ??? 			                |    |    | ✅ |
+| `CHT`  | ChatterResourceHandler          	| ✅ |    | ✅ |
 | `CHV`  | ChatterEventResourceManager		|    | ✅ |
-| `COVERNODETABLE`  | CoverHintNodeManager 	| ✅ | ✅ |
+| `COVERNODETABLE`  | CoverHintNodeManager 	| ✅ | ✅ | ✅ |
 | `DLG`  | DialogTreeResourceHandler		| ✅ | ✅ |
-| `EARS_ITXD`  | ITXDResourceManager 		| ✅ |    |
-| `EARS_MESH`  | MeshResource 			| ✅ |    |
-| `EARS_RES_ITXD`  | ITXDResourceManager 	| ✅ |    |
-| `FFN`  | FontManager 				| ✅ | ✅ |
-| `FFN-LR`  | FontManager 			| ✅ | ✅ |
-| `FX`  | AudioDataManager 			| ✅ | ✅ |
+| `EARS_ITXD`  | ITXDResourceManager 		| ✅ |    | ✅ |
+| `EARS_MESH`  | MeshResource 			| ✅ |    | ✅ |
+| `EARS_RES_ITXD`  | ITXDResourceManager 	| ✅ |    | ✅ |
+| `FFN`  | FontManager 				| ✅ | ✅ | ✅ |
+| `FFN-LR`  | FontManager 			| ✅ | ✅ | ✅ |
+| `FX`  | AudioDataManager 			| ✅ | ✅ | ✅ |
 | `GET`  | ChatterTunerResourceManager		|    | ✅ |
-| `GNX`  | AudioDataManager 			| ✅ | ✅ |
-| `GRAPH`  | GraphManager 			| ✅ | ✅ |
-| `GRT`  | GenderRecResourceHandler 		| ✅ | ✅ |
-| `HKA`  | HavokResource 			| ✅ | ✅ |
-| `HKO`  | HavokResource 			| ✅ | ✅ |
-| `HKT`  | HavokResource 			| ✅ | ✅ |
-| `HKX`  | HavokResource 			|    | ✅ |
-| `HUD`  | HUDResourceManager 			| ✅ |    |
-| `ISM`  | ImpactSurfaceMatrix 			| ✅ | ✅ |
-| `LH2`  | LocaleManager 			| ✅ | ✅ |
-| `LHR`  | LocaleManager 			| ✅ | ✅ |
-| `LightTOC`  | LightingManager 		| ✅ | ✅ |
-| `LUA`  | LuaScriptManager 			| ✅ | ✅ |
-| `LUAC`  | LuaScriptManager 			| ✅ | ✅ |
+| `GNX`  | AudioDataManager 			| ✅ | ✅ | ✅ |
+| `GRAPH`  | GraphManager 			| ✅ | ✅ | ✅ |
+| `GRT`  | GenderRecResourceHandler 		| ✅ | ✅ | ✅ |
+| `HKA`  | HavokResource 			| ✅ | ✅ | ✅ |
+| `HKO`  | HavokResource 			| ✅ | ✅ | ✅ |
+| `HKT`  | HavokResource 			| ✅ | ✅ | ✅ |
+| `HKX`  | HavokResource 			|    | ✅ | ✅ |
+| `HUD`  | HUDResourceManager 			| ✅ |    | ✅ |
+| `ISM`  | ImpactSurfaceMatrix 			| ✅ | ✅ | ✅ |
+| `LH2`  | LocaleManager 			| ✅ | ✅ | ✅ |
+| `LHR`  | LocaleManager 			| ✅ | ✅ | ✅ |
+| `LightTOC`  | LightingManager 		| ✅ | ✅ | ✅ |
+| `LUA`  | LuaScriptManager 			| ✅ | ✅ | ✅ |
+| `LUAC`  | LuaScriptManager 			| ✅ | ✅ | ✅ |
 | `Material`  | MaterialResourceHandler		|    | ✅ |
 | `MaterialSwapListResource`  | ZRMatSwapManager|    | ✅ |
 | `Mesh`  | GeomManager 			|    | ✅ |
 | `MeshPlugin`  | MeshPluginHandler 		|    | ✅ |
 | `MeshVolatile`  | GeomManager 		|    | ✅ |
-| `MetaModel`  | MetaModelMgr 			| ✅ | ✅ |
+| `MetaModel`  | MetaModelMgr 			| ✅ | ✅ | ✅ |
 | `MFDB`  | MobFace::MobFace 			| ✅ |    |
 | `MFTX`  | MobFace::TextureCache 		| ✅ |    |
-| `MIX`  | AudioDataManager 			| ✅ | ✅ |
-| `MM_InstanceLightingData`  | MetaModelMgr 	| ✅ | ✅ |
+| `MIX`  | AudioDataManager 			| ✅ | ✅ | ✅ |
+| `MM_InstanceLightingData`  | MetaModelMgr 	| ✅ | ✅ | ✅ |
 | `MobFace`  | MobFaceManager 			|    | ✅ |
-| `MSX`  | AudioDataManager 			| ✅ | ✅ |
-| `OCC`  | OccluderMgr 				| ✅ |    |
+| `MSX`  | AudioDataManager 			| ✅ | ✅ | ✅ |
+| `OCC`  | OccluderMgr 				| ✅ |    | ✅ |
 | `PAD`  | PADataResourceHandler		|    | ✅ |
 | `PanoResource`  | PanoManager 		| ✅ |    |
 | `PartsDB`  | PartedModelManager		|    | ✅ |
 | `PFR`  | AptResourceManager 			|    | ✅ |
-| `RCB`  | CCTDataManager 			| ✅ | ✅ |
-| `SBK`  | AudioDataManager 			| ✅ | ✅ |
+| `RCB`  | CCTDataManager 			| ✅ | ✅ | ✅ |
+| `RCM`  | ??? 			                |    |    | ✅ |
+| `RMS`  | ??? 			                |    |    | ✅ |
+| `rwID_TEXDICTIONARY`  | ??? 			|    |    | ✅ |
+| `SBK`  | AudioDataManager 			| ✅ | ✅ | ✅ |
 | `Score`  | Scorekeeper 			| ✅ | ✅ |
-| `SHK`  | ShockProfileManager 			| ✅ | ✅ |
+| `SHK`  | ShockProfileManager 			| ✅ | ✅ | ✅ |
 | `SimGroup`  | SimManager			|    | ✅ |
-| `SMB`  | AudioDataManager 			| ✅ | ✅ |
-| `StreamTOC`  | StreamManager 			| ✅ |    |
+| `SMB`  | AudioDataManager 			| ✅ | ✅ | ✅ |
+| `StreamTOC`  | StreamManager 			| ✅ |    | ✅ |
 | `Streetmap`  | StreetMapHandler 		| ✅ |    |
-| `TEXT`  | TextResource 			| ✅ | ✅ (CTextResource) |
+| `TEXT`  | TextResource 			| ✅ | ✅ (CTextResource) | ✅ |
 | `tg4d`  | TM_ResourceHandler 			|    | ✅ |
 | `tg4h`  | TM_ResourceHandler 			|    | ✅ |
-| `TOB`  | TextOverlayResourceManager		|    | ✅ |
+| `TOB`  | TextOverlayResourceManager		|    | ✅ | ✅ |
 | `TRB`  | TurfManager				|    | ✅ |
 | `TreeModel`  | GodfatherTreeManager		|    | ✅ |
-| `TRINITY_SEQ_MASTER`  | TrinityManager 	| ✅ | ✅ (TrinityGameInterface) |
-| `UIC`  | UICSVResourceManager 		| ✅ |    |
-| `UIE`  | AptResourceManager 			| ✅ | ✅ |
-| `UIX`  | AptResourceManager 			| ✅ | ✅ |
-| `VariableDictionary`  | VariableManager 	| ✅ | ✅ |
-| `VFX`  | VFXDataManager 			| ✅ | ✅ |
+| `TRINITY_SEQ_MASTER`  | TrinityManager 	| ✅ | ✅ (TrinityGameInterface) | ✅ |
+| `UIC`  | UICSVResourceManager 		| ✅ |    | ✅ |
+| `UIE`  | AptResourceManager 			| ✅ | ✅ | ✅ |
+| `UIX`  | AptResourceManager 			| ✅ | ✅ | ✅ |
+| `VariableDictionary`  | VariableManager 	| ✅ | ✅ | ✅ |
+| `VFX`  | VFXDataManager 			| ✅ | ✅ | ✅ |
 | `WGI`  | WorldGraphManager			| ✅ | ✅ |
