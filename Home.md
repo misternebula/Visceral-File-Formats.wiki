@@ -1,6 +1,7 @@
 ## Known
 - `.alb` and `.ctb` - [NPC Chatter](NPC-Chatter)
 - `.bbn.PS3` - [Bone Bindings](Bone-Bindings)
+- `.bnk.PS3` - MotionBank
 - `.dff.PS3.preinstanced` and `.rws.PS3.preinstanced` - [Mesh Storage](RenderWare-Binary-Stream-‐-EA-Custom-Sections)
 - `.exa.snu` - Voicelines
 - `.hko.PS3`, `.hkt.PS3` - [Havok collision data](Havok-Collision-Files)
@@ -21,7 +22,6 @@
 - `.acs.PS3` - Something to do with collision.
 - `.amb` - Ambient sounds?
 - `.aub`
-- `.bnk.PS3` - Animation Bank
 - `.bsp` - Level data stored in a K-D tree
 - `.dat` - SimGroups
 - `.graph` - Navigation graphs?
