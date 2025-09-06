@@ -64,13 +64,13 @@
 | `SMB`  | AudioDataManager 			| ✅ | ✅ | ✅ |
 | `StreamTOC`  | StreamManager 			| ✅ |    | ✅ |
 | `Streetmap`  | StreetMapHandler 		| ✅ |    |
-| `TEXT`  | TextResource 			| ✅ | ✅ (CTextResource) | ✅ |
+| `TEXT`  | TextResource / CTextResource 	| ✅ | ✅ | ✅ |
 | `tg4d`  | TM_ResourceHandler 			|    | ✅ |
 | `tg4h`  | TM_ResourceHandler 			|    | ✅ |
 | `TOB`  | TextOverlayResourceManager		|    | ✅ | ✅ |
 | `TRB`  | TurfManager				|    | ✅ |
 | `TreeModel`  | GodfatherTreeManager		|    | ✅ |
-| `TRINITY_SEQ_MASTER`  | TrinityManager 	| ✅ | ✅ (TrinityGameInterface) | ✅ |
+| `TRINITY_SEQ_MASTER`  | TrinityManager / TrinityGameInterface	| ✅ | ✅ | ✅ |
 | `UIC`  | UICSVResourceManager 		| ✅ |    | ✅ |
 | `UIE`  | AptResourceManager 			| ✅ | ✅ | ✅ |
 | `UIX`  | AptResourceManager 			| ✅ | ✅ | ✅ |
