@@ -4,7 +4,7 @@
 struct ChrCntl_ChrInfo_s
 {
   int offsetToRelocationTable;
-  int version; // 23 in TSG and GF2
+  int version; // 22 in GF1, 23 in TSG and GF2
   unsigned int nameID[4];
   int numSkeletons;
   EA::CCT::Skeleton *skeletons;
