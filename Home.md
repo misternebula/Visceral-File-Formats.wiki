@@ -2,8 +2,10 @@
 - `.alb` and `.ctb` - [NPC Chatter](NPC-Chatter)
 - `.bbn.PS3` - [Bone Bindings](Bone-Bindings)
 - `.bnk.PS3` - MotionBank
+- `.dat` - SimGroups
 - `.dff.PS3.preinstanced` and `.rws.PS3.preinstanced` - [Mesh Storage](RenderWare-Binary-Stream-‐-EA-Custom-Sections)
 - `.exa.snu` - Voicelines
+- `.graph` - Navigation graphs
 - `.hko.PS3`, `.hkt.PS3` - [Havok collision data](Havok-Collision-Files)
 - `.imb` - [Impact tables](Impact-Tables)
 - `.LH2` - [LocoHasho2 localisation files](LH2)
@@ -14,6 +16,7 @@
 - `.rcb.PS3` - [Character Information](ChrInfo)
 - `.sbk` - (Magic: "KNBS") Sound bank files
 - `.str` - Generic container
+- `.toc` - Stream table of contents
 - `.txd` - Texture dictionaries
 - `.uix` - (Magic: "uixf") EA APT UI scripts
 - `.xml.PS3` - (Magic: "SEQM") [Descriptions of IGC shots](Trinity-Sequences)
@@ -23,14 +26,11 @@
 - `.amb` - Ambient sounds?
 - `.aub`
 - `.bsp` - Level data stored in a K-D tree
-- `.dat` - SimGroups
-- `.graph` - Navigation graphs?
 - `.hud.bin` - HUD files?
 - `.inf` - (Magic: "FONT") Font files. Doesn't contain the actual graphics.
 - `.mib` - Audio mixing?
 - `.rcm_b` - In folders named "audioscripts\char\voc".
 - `.smb` - Lists .exa.snu files that can be played in certain areas/levels?
 - `StreamSetConfig`
-- `.toc` - Stream table of contents?
 - `.tox.PS3` - (Magic: "1BOT") Something to do with movie files.
 - `.vfb` - Visual effects storage
