@@ -9,7 +9,7 @@ struct __cppobj ImpactTableResourceHeader
   unsigned __int16 m_numImpactTypes;
   unsigned __int16 m_numSurfaceTypes;
   unsigned __int16 m_numVfxGuids;
-  unsigned int *m_pMatrixOfGuidIndices; // Changed from an int16 - Matrix this points to is unknown format
+  unsigned __int16 *m_pMatrixOfGuidIndices;
   VfxGuid *m_pVfxGuidArray;
   ImpactTypeArrayEntry *m_pImpactTypeArray;
   SurfaceTypeArrayEntry *m_pSurfaceTypeArray;
