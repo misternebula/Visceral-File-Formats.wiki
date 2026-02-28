@@ -1,4 +1,4 @@
-| Identifier | Registrar Class | GF1 | TSG | DS1 VSlice | GF2 | Handle Class |
+| Identifier | Registrar Class | GF1 | TSG | DS1* | GF2 | Handle Class |
 | ------------- | ---------------------------------------------	| -- | -- | -- | -- | -------- |
 | `ACS`  | ??? 							| ❌ | ✅ | ❌ | ❌ |
 | `AMX`  | AudioDataManager 					| ✅ | ✅ | ✅ | ✅ |
@@ -80,3 +80,5 @@
 | `VariableDictionary`  | VariableManager 		        | ✅ | ✅ | ✅ | ✅ |
 | `VFX`  | VFXDataManager 					| ✅ | ✅ | ✅ | ✅ |
 | `WGI`  | WorldGraphManager					| ✅ | ❌ | ❌ | ✅ |
+
+*Deep Space 1 20/4/07 vertical slice
